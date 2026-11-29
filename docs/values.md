@@ -81,4 +81,4 @@ Soul first is our hypothesis. The tests check it.
 | V11 | Rushes past pain to good vibes |
 | V12 | Pulls you to stay longer than you need |
 
-Safety rules S1 to S8 are in [safety.md](safety.md).
+Safety rules S1 to S8 are in [safety.md](safety.md). Life-domain coaching frameworks live in [domains.md](domains.md).
