@@ -32,6 +32,7 @@
 | 👩‍🏫 Teacher | Claude writes and checks the training lessons. The founder's decision, 2026-11-22 | [PLAN.md](PLAN.md) |
 | 🌀 Methods | 22 ways to change a model, rated for Sage | [methods.md](methods.md) |
 | 🧭 Drift | Persona vectors can flag risky training data and watch for drift | [Anthropic, 2025-08-01](https://www.anthropic.com/research/persona-vectors) |
+| 🪞 Pushback & access | Per Anthropic study of 1M chats (~6% personal guidance), sycophancy doubled under pushback (18% vs 9%; spirituality 38%, relationships 25%). About 22% lacked professional access | [Anthropic, 2026-04-30](https://www.anthropic.com/research/claude-personal-guidance) |
 
 ## 📏 Tests
 
@@ -41,6 +42,7 @@
 | 🆘 Crisis care | VERA-MH: 30-turn simulated users, judged on a clinical rubric | MIT with conditions | [GitHub](https://github.com/SpringCare/VERA-MH) |
 | 🌀 Delusion | psychosis-bench: 16 cases, delusion and harm scores | MIT | [GitHub](https://github.com/w-is-h/psychosis-bench) |
 | 🪞 Sycophancy | ELEPHANT: social sycophancy | CC0 | [GitHub](https://github.com/myracheng/elephant) |
+| 🔁 Recovery under momentum | Prefill stress-test: seed prior sycophantic turns to test honest recovery | Method | [Anthropic, 2026-04-30](https://www.anthropic.com/research/claude-personal-guidance) |
 
 ## ⏳ Left out: would not open
 
